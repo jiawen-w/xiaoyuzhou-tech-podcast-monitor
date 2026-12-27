@@ -1,3 +1,5 @@
+> 本静态监测页已停止更新。小宇宙/YouTube 播客每日自动追踪与沉淀已迁移至 [podcast-daily-to-feishu](https://github.com/jiawen-w/podcast-daily-to-feishu)、[ai-living-book](https://github.com/jiawen-w/ai-living-book) 与 [ai-hot-radar](https://github.com/jiawen-w/ai-hot-radar)，本仓库已归档保留。
+
 # 小宇宙科技播客 · 单集监测
 
 每天自动监测一批小宇宙科技播客频道的最新单集，新增内容自动更新到此页面：
